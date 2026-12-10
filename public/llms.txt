@@ -1,0 +1,22 @@
+# Kealm LUCID Packaging Calculator
+
+> Free browser-local packaging weight calculator for Shopify merchants preparing German ZSVR LUCID reports from Shopify Orders CSV.
+
+The free tool parses CSV files in a browser Web Worker and calculates weights 100% on the device. No order rows, customer data, or files are uploaded. Usage event names and contact details submitted to the early-access waitlist are handled separately. The local workflow supports data minimization under GDPR (DSGVO).
+
+## Reporting and calculation rules
+
+- [ZSVR — data reporting in LUCID](https://www.verpackungsregister.org/systembeteiligung-und-datenmeldung/datenmeldung): For packaging subject to system participation, register with LUCID, participate in a system, and submit the same material types and masses to LUCID and the system operator. The initial planned volume report (Planmengenmeldung) for next year is available through 31 December of the current year.
+- [ZSVR — XML reporting and material codes](https://www.verpackungsregister.org/fileadmin/LUCID/Anleitung_XML_Datenmeldung.pdf#page=7): Use kilograms with three decimal places (0.001 kg, displayed as 0,001 kg in German). The eight categories are glass, paper/paperboard/cardboard (PPK), ferrous metals, aluminium, plastics, beverage cartons, other composites, and other materials. Use VerpackG material codes for 2019–2026 and VerpackDG codes from reporting year 2027, when liquid cartons (68000) replace beverage cartons (60000).
+- [Shopify CSV workflow](https://kealm-lucid-app.karmiy-hong.workers.dev/shopify-lucid-calculator): Kealm groups continuation rows by order so each order’s outer box is counted once. An order with a populated `Canceled at` value is excluded by default. The tool sums primary packaging per unit and shipping packaging per order, and exports material totals, CSV, or draft XML (HPM1, HMM1, HJM1) for manual review and filing.
+
+## Pricing
+
+- [Free browser calculator](https://kealm-lucid-app.karmiy-hong.workers.dev/): €0 for local calculation, CSV and manual XML drafts.
+- [Early-access waitlist](https://kealm-lucid-app.karmiy-hong.workers.dev/): $149/year announced for planned automated Shopify-to-LUCID sync. Current signup is a waitlist.
+
+## Pages
+
+- [LUCID packaging calculator](https://kealm-lucid-app.karmiy-hong.workers.dev/): Shopify merchants who need free local packaging weight totals and draft exports.
+- [Shopify LUCID CSV calculator](https://kealm-lucid-app.karmiy-hong.workers.dev/shopify-lucid-calculator): Shopify operators who need to group multiline exports and review eligible German orders.
+- [VerpackG / VerpackDG 2027 Mengenmeldung](https://kealm-lucid-app.karmiy-hong.workers.dev/verpackg-mengenmeldung-2027): German-speaking merchants checking 2027 material codes and ZSVR report types.

@@ -1,0 +1,106 @@
+{
+  "en": {
+    "title": "LUCID reporting rules and options",
+    "headers": [
+      "Option",
+      "Workflow and data handling",
+      "Price"
+    ],
+    "facts": [
+      {
+        "text": "ZSVR LUCID: Submit the next year’s initial planned quantities (Planmengenmeldung) by 31 December when using that report type. Report the same quantities and material categories to LUCID and your dual system operator.",
+        "url": "https://www.verpackungsregister.org/systembeteiligung-und-datenmeldung/datenmeldung"
+      },
+      {
+        "text": "Use kilograms to three decimal places (0.001 kg, displayed as 0,001 kg in German). VerpackG material categories apply to 2019–2026 reporting years. For 2027 reporting onwards, VerpackDG replaces beverage cartons (60000) with liquid cartons (68000).",
+        "url": "https://www.verpackungsregister.org/fileadmin/LUCID/Anleitung_XML_Datenmeldung.pdf#page=7"
+      },
+      {
+        "text": "Shopify Orders CSV continuation rows are grouped by order, so the outer box is counted once per order. A populated Canceled at field excludes the order by default. Total packaging = product weights × quantities + parcel packaging per order."
+      },
+      {
+        "text": "The free calculator parses Shopify CSVs in a browser Web Worker and computes weights on your device. No order rows or customer data are uploaded. The site sends usage event names and accepts contact details submitted to the waitlist."
+      }
+    ],
+    "rows": [
+      [
+        "Kealm free tool",
+        "Local order grouping, packaging totals by material, and CSV / LUCID XML drafts for manual review and filing.",
+        "€0"
+      ],
+      [
+        "Manual spreadsheet",
+        "Group continuation rows, check cancellations and maintain material codes and units manually.",
+        "Spreadsheet license and staff time"
+      ],
+      [
+        "Cloud packaging software",
+        "Provider imports or syncs order data. Reporting functions vary by provider.",
+        "Provider quote or subscription"
+      ],
+      [
+        "Kealm early access",
+        "Planned Shopify-to-LUCID automation and 2027 material sync.",
+        "$149/year · waitlist"
+      ]
+    ],
+    "features": [
+      "Browser-local Shopify Orders CSV import and continuation-row grouping",
+      "Default cancellation exclusion using Canceled at",
+      "Eight ZSVR material categories and year-sensitive carton codes",
+      "Material totals, CSV export and LUCID XML drafts (HPM1, HMM1, HJM1)"
+    ]
+  },
+  "de": {
+    "title": "LUCID-Mengenmeldung: Regeln und Werkzeuge",
+    "headers": [
+      "Option",
+      "Ablauf und Datenverarbeitung",
+      "Preis"
+    ],
+    "facts": [
+      {
+        "text": "ZSVR LUCID: Die initiale Planmengenmeldung für das Folgejahr ist bis zum 31. Dezember möglich. Stimmen Sie Mengen und Materialarten mit der Meldung an Ihr duales System ab.",
+        "url": "https://www.verpackungsregister.org/systembeteiligung-und-datenmeldung/datenmeldung"
+      },
+      {
+        "text": "Das Register erfasst Kilogramm auf drei Nachkommastellen (0,001 kg). Für die Meldejahre 2019–2026 gelten die VerpackG-Materialarten. Ab Meldejahr 2027 ersetzt VerpackDG Getränkekartonverpackungen (60000) durch Flüssigkeitskartons (68000).",
+        "url": "https://www.verpackungsregister.org/fileadmin/LUCID/Anleitung_XML_Datenmeldung.pdf#page=7"
+      },
+      {
+        "text": "Kealm gruppiert Shopify-CSV-Folgezeilen je Bestellung und zählt den Versandkarton einmal je Bestellung. Bestellungen mit Eintrag in Canceled at sind standardmäßig ausgeschlossen. Gesamtgewicht = Produktverpackung × Stückzahl + Versandverpackung je Bestellung."
+      },
+      {
+        "text": "Der kostenlose Rechner liest Shopify-CSV-Dateien im Web Worker und berechnet Gewichte lokal. Bestell- und Kundendaten bleiben auf dem Gerät. Die Website übermittelt Namen von Nutzungsereignissen und freiwillig eingegebene Wartelistendaten."
+      }
+    ],
+    "rows": [
+      [
+        "Kealm kostenlos",
+        "Bestellungen lokal gruppieren, Materialmengen berechnen und CSV sowie LUCID-XML-Entwürfe für die manuelle Meldung erstellen.",
+        "0 €"
+      ],
+      [
+        "Manuelle Tabelle",
+        "Folgezeilen gruppieren, Stornos prüfen sowie Materialcodes und Einheiten manuell pflegen.",
+        "Tabellenlizenz und Arbeitszeit"
+      ],
+      [
+        "Cloud-Verpackungssoftware",
+        "Der Anbieter importiert oder synchronisiert Bestelldaten. Meldefunktionen variieren.",
+        "Angebot oder Abonnement"
+      ],
+      [
+        "Kealm Early Access",
+        "Geplante Shopify-Automatisierung für LUCID und Material-Sync 2027.",
+        "149 US-$/Jahr · Warteliste"
+      ]
+    ],
+    "features": [
+      "Shopify-Bestell-CSV lokal einlesen und Folgezeilen gruppieren",
+      "Ausschluss von Stornos anhand von Canceled at",
+      "Acht ZSVR-Materialarten und jahresabhängige Kartoncodes",
+      "Materialmengen, CSV und LUCID-XML-Entwürfe (HPM1, HMM1, HJM1)"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+Name,Shipping Country,Financial Status,Fulfillment Status,Cancelled at,Lineitem quantity,Lineitem sku,Lineitem name
+#901,DE,paid,fulfilled,,3,X,Test
+#901,,,,,2,Y,Test

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shopify LUCID Packaging Weight Calculator | Kealm</title>
+    <meta name="description" content="Calculate packaging weights from Shopify Orders CSV for German ZSVR LUCID reports. Export material totals and XML drafts locally, without uploading orders." />
+    <meta
+      name="keywords"
+      content="German LUCID packaging weight calculator, Shopify LUCID CSV calculator, VerpackG Mengenmeldung 2027, ZSVR LUCID XML, Verpackungsgesetz Rechner, LUCID Datenmeldung, Shopify Verpackungsgewicht berechnen"
+    />
+    <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
+    <link rel="canonical" href="https://kealm-lucid-app.karmiy-hong.workers.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kealm" />
+    <meta property="og:url" content="https://kealm-lucid-app.karmiy-hong.workers.dev/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:title" content="Shopify LUCID Packaging Weight Calculator | Kealm" />
+    <meta property="og:description" content="Calculate packaging weights from Shopify Orders CSV for German ZSVR LUCID reports. Export material totals and XML drafts locally, without uploading orders." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shopify LUCID Packaging Weight Calculator | Kealm" />
+    <meta name="twitter:description" content="Calculate packaging weights from Shopify Orders CSV for German ZSVR LUCID reports. Export material totals and XML drafts locally, without uploading orders." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Kealm German LUCID Packaging Weight Calculator",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web Browser",
+            "url": "https://kealm-lucid-app.karmiy-hong.workers.dev/",
+            "inLanguage": [
+              "en",
+              "de"
+            ],
+            "description": "Browser-local Shopify LUCID CSV calculator for German VerpackG Mengenmeldung 2027 and ZSVR LUCID XML draft generation (HPM1, HMM1, HJM1).",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does the Shopify LUCID CSV calculator calculate German packaging weights?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Export your Shopify Orders CSV (UTF-8 up to 25 MiB) and drop it into Kealm. The calculator filters eligible German shipments, lets you enter product and parcel packaging weights in grams per material, and aggregates total kilograms for your VerpackG Mengenmeldung."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does my Shopify Orders CSV get uploaded to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. The German LUCID packaging weight calculator runs 100% locally in your browser via a Web Worker. Your Shopify CSV and customer order data never leave your device."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Kealm generate ZSVR LUCID XML drafts for VerpackG Mengenmeldung 2027?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. After reviewing quarantined orders, reporting period coverage, and carton classification, you can export a material summary CSV or a manual ZSVR LUCID XML draft for HPM1 (initial planned volumes), HMM1 (in-year volumes), and HJM1 (year-end volumes) to reconcile with your dual system operator."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are cancelled, refunded, digital, or non-German Shopify orders handled?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Kealm automatically quarantines orders outside Germany, missing destinations, digital-only orders, cancelled orders, fully refunded orders, and unfulfilled shipments. You can review flagged orders and manually exclude individual orders before exporting."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- seo-fallback -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
